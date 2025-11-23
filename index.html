@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Abhinav Reddy Likki | Data-Driven Digital Marketing Analyst</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Abhinav Reddy Likki, Data-Driven Digital Marketing Analyst specializing in SEO, PPC, GA4, SQL, Python, and marketing analytics." />
+  <style>
+    :root {
+      --bg: #020617;
+      --bg-alt: #020617;
+      --card: #0b1220;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --accent-strong: #1d4ed8;
+      --text: #e5e7eb;
+      --text-soft: #9ca3af;
+      --border: #1f2937;
+      --danger: #ef4444;
+      --radius-lg: 18px;
+      --radius-xl: 28px;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.65);
+      --shadow-sm: 0 10px 30px rgba(15, 23, 42, 0.5);
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: radial-gradient(circle at top left, #0b1120, #020617 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      min-height: 100vh;
+      color: var(--text);
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Top nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: linear-gradient(
+        to bottom,
+        rgba(15, 23, 42, 0.94),
+        rgba(15, 23, 42, 0.75),
+        transparent
+      );
+      border-bottom: 1px solid rgba(15, 23, 42, 0.8);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 1.5rem;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 0, #38bdf8, #1d4ed8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #e5e7eb;
+      box-shadow: 0 10px 30px rgba(37, 99, 235, 0.85);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      font-size: 0.85rem;
+    }
+
+    .brand-name {
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .brand-tagline {
+      font-size: 0.75rem;
+      color: var(--text-soft);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+    }
+
+    .nav-links a {
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      color: var(--text-soft);
+      border: 1px solid transparent;
+      transition: all 0.18s ease-out;
+    }
+
+    .nav-links a:hover {
+      color: #e5e7eb;
+      border-color: rgba(148, 163, 184, 0.5);
+      background: rgba(15, 23, 42, 0.7);
+    }
+
+    .nav-cta {
+      font-size: 0.8rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      color: #e5e7eb;
+      background: radial-gradient(circle at top left, #1d4ed8, #0f172a);
+      box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.8),
+        0 12px 30px rgba(30, 64, 175, 0.7);
+      cursor: pointer;
+      transition: transform 0.16s ease-out, box-shadow 0.16s ease-out,
+        background 0.16s ease-out;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(37, 99, 235, 0.75);
+      background: radial-gradient(circle at top left, #2563eb, #1e40af);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 4rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(37, 99, 235, 0.55);
+      color: var(--accent);
+      font-size: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 5px rgba(34, 197, 94, 0.25);
+    }
+
+    .hero-title {
+      font-size: clamp(2.3rem, 3vw + 1rem, 3rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-highlight {
+      background: linear-gradient(to right, #60a5fa, #a855f7, #22c55e);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-soft);
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+      font-size: 0.8rem;
+    }
+
+    .hero-tag {
+      padding: 0.18rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid rgba(75, 85, 99, 0.8);
+      background: rgba(15, 23, 42, 0.8);
+      color: var(--text-soft);
+    }
+
+    .hero-body {
+      font-size: 0.95rem;
+      color: #d1d5db;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .btn-text {
+      font-size: 0.85rem;
+      border-radius: 999px;
+      padding: 0.55rem 1.25rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease-out, box-shadow 0.15s ease-out,
+        background 0.15s ease-out, border-color 0.15s ease-out,
+        color 0.15s ease-out;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .btn-primary {
+      background: radial-gradient(circle at top left, #2563eb, #1e40af);
+      color: #f9fafb;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(37, 99, 235, 0.8);
+      background: radial-gradient(circle at top left, #3b82f6, #1d4ed8);
+    }
+
+    .btn-secondary {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(156, 163, 175, 0.65);
+      color: var(--text-soft);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(209, 213, 219, 0.9);
+      color: #e5e7eb;
+      background: rgba(15, 23, 42, 0.95);
+    }
+
+    .btn-text {
+      background: transparent;
+      color: var(--accent);
+      padding-inline: 0;
+    }
+
+    .btn-text span {
+      border-bottom: 1px dashed rgba(37, 99, 235, 0.7);
+    }
+
+    .btn-text:hover span {
+      border-bottom-style: solid;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.8rem;
+      font-size: 0.75rem;
+    }
+
+    .meta-card {
+      padding: 0.65rem 0.7rem;
+      border-radius: 0.9rem;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(31, 41, 55, 0.8);
+    }
+
+    .meta-label {
+      color: var(--text-soft);
+      margin-bottom: 0.25rem;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .meta-value {
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+
+    /* Hero side card */
+    .hero-card {
+      background: radial-gradient(circle at top left, #0b1120, #020617 60%);
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      padding: 1.25rem 1.2rem;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at 10% 0%, rgba(56, 189, 248, 0.2), transparent 55%),
+        radial-gradient(circle at 100% 100%, rgba(59, 130, 246, 0.23), transparent 55%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text-soft);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      font-size: 0.7rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.7rem;
+      margin: 0.85rem 0 1rem;
+      font-size: 0.8rem;
+    }
+
+    .stat {
+      background: rgba(15, 23, 42, 0.85);
+      border-radius: 0.9rem;
+      padding: 0.5rem 0.65rem;
+      border: 1px solid rgba(51, 65, 85, 0.9);
+    }
+
+    .stat-label {
+      font-size: 0.7rem;
+      color: var(--text-soft);
+      margin-bottom: 0.1rem;
+    }
+
+    .stat-value {
+      font-weight: 600;
+    }
+
+    .stack-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.6rem;
+      font-size: 0.72rem;
+    }
+
+    .stack-tag {
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+    }
+
+    section {
+      padding: 3.25rem 0;
+    }
+
+    section:nth-of-type(odd),
+    section:nth-of-type(even) {
+      background: radial-gradient(circle at top left, #020617, #020617 60%);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      max-width: 420px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      padding: 1rem 1.1rem;
+      border: 1px solid rgba(31, 41, 55, 0.95);
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+    }
+
+    .skill-title {
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .skill-body {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+    }
+
+    .skills-list {
+      margin-top: 0.35rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+    }
+
+    .skills-list span {
+      padding: 0.2rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    /* Visual Dashboards gallery under Projects */
+    .dashboards-wrapper {
+      margin-top: 2.2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(31, 41, 55, 0.8);
+    }
+
+    .dashboards-title {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .dashboards-subtitle {
+      font-size: 0.85rem;
+      color: var(--text-soft);
+      margin-bottom: 1.1rem;
+      max-width: 520px;
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .dashboard-item {
+      background: var(--card);
+      border-radius: 0.9rem;
+      padding: 0.45rem 0.45rem 0.8rem;
+      border: 1px solid rgba(31, 41, 55, 0.9);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.7);
+      overflow: hidden;
+    }
+
+    .dashboard-thumb {
+      border-radius: 0.7rem;
+      overflow: hidden;
+      border: 1px solid rgba(51, 65, 85, 0.9);
+      margin-bottom: 0.45rem;
+    }
+
+    .dashboard-thumb img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.2s ease-out;
+    }
+
+    .dashboard-item:hover .dashboard-thumb img {
+      transform: scale(1.03);
+    }
+
+    .dashboard-label {
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .dashboard-tagline {
+      font-size: 0.76rem;
+      color: var(--text-soft);
+    }
+
+    @media (max-width: 900px) {
+      .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+
+    .project-card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      padding: 1.1rem 1.15rem;
+      border: 1px solid rgba(31, 41, 55, 0.95);
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(55, 65, 81, 0.95);
+      color: var(--text-soft);
+    }
+
+    .project-title {
+      font-size: 0.95rem;
+      margin-top: 0.1rem;
+    }
+
+    .project-metric {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .project-body {
+      font-size: 0.85rem;
+      color: var(--text-soft);
+    }
+
+    .project-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.25rem;
+      font-size: 0.76rem;
+    }
+
+    .project-meta span {
+      padding: 0.18rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+    }
+
+    .timeline {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .exp-card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      padding: 1rem 1.1rem;
+      border: 1px solid rgba(31, 41, 55, 0.95);
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+    }
+
+    .exp-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .exp-role {
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    .exp-company {
+      font-size: 0.85rem;
+      color: var(--text-soft);
+    }
+
+    .exp-meta {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .exp-list {
+      margin: 0.45rem 0 0;
+      padding-left: 1rem;
+      font-size: 0.84rem;
+      color: var(--text-soft);
+    }
+
+    .exp-list li + li {
+      margin-top: 0.2rem;
+    }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .edu-card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      padding: 0.9rem 1.05rem;
+      border: 1px solid rgba(31, 41, 55, 0.95);
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+      font-size: 0.84rem;
+    }
+
+    .edu-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .edu-school {
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      margin: 0.15rem 0;
+    }
+
+    .edu-meta {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr);
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      padding: 1.1rem 1.2rem;
+      border: 1px solid rgba(31, 41, 55, 0.95);
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+      font-size: 0.86rem;
+    }
+
+    .contact-item {
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.1rem;
+    }
+
+    .contact-value {
+      font-size: 0.9rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.7rem;
+    }
+
+    .chip-link {
+      font-size: 0.8rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(55, 65, 81, 0.95);
+      background: rgba(15, 23, 42, 0.92);
+      color: var(--text-soft);
+    }
+
+    .chip-link:hover {
+      border-color: rgba(148, 163, 184, 0.9);
+      color: #e5e7eb;
+    }
+
+    .contact-note {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      margin-top: 0.9rem;
+    }
+
+    .footer {
+      border-top: 1px solid rgba(31, 41, 55, 0.95);
+      padding: 1.25rem 0 1.6rem;
+      background: #020617;
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.7rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-card {
+        order: -1;
+      }
+      .skills-grid,
+      .projects-grid,
+      .edu-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero {
+        padding-top: 3.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <!-- NAVBAR -->
+    <header class="nav">
+      <div class="nav-inner">
+        <div class="brand">
+          <div class="brand-logo">AR</div>
+          <div class="brand-text">
+            <span class="brand-name">Abhinav Reddy Likki</span>
+            <span class="brand-tagline">Data-Driven Digital Marketing Analyst</span>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="nav-cta" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">
+          Open to Roles
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Open to Digital Marketing / Marketing Analytics roles
+          </div>
+          <h1 class="hero-title">
+            Data-Driven <span class="hero-highlight">Digital Marketing Analyst</span>
+          </h1>
+          <p class="hero-subtitle">
+            SEO • SEM/PPC • Paid Social • Marketing Automation • GA4 • SQL • Python • CRO
+          </p>
+          <div class="hero-tags">
+            <span class="hero-tag">3+ years experience</span>
+            <span class="hero-tag">Performance & Growth Marketing</span>
+            <span class="hero-tag">Marketing Analytics & Attribution</span>
+          </div>
+          <p class="hero-body">
+            I help brands grow faster using analytics, automation and high-intent performance marketing.
+            I design and optimize full-funnel strategies that improve traffic, engagement, conversions and ROI across
+            SEO, PPC, email and paid social.
+          </p>
+
+          <div class="hero-buttons">
+            <!-- View Résumé opens your Google Drive PDF in a new tab -->
+            <a href="https://drive.google.com/file/d/1523T6gv5bTClI2eRoEMt_Lhq3TAxaVo4/view?usp=sharing"
+               class="btn-primary"
+               target="_blank"
+               rel="noopener">
+              View Résumé
+            </a>
+            <a href="#projects" class="btn-secondary">View Projects</a>
+            <button class="btn-text" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">
+              <span>Let’s connect</span> →
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-card">
+              <div class="meta-label">Core Strength</div>
+              <div class="meta-value">Analytics-driven growth</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-label">Key Tools</div>
+              <div class="meta-value">GA4 • GTM • SQL • Python</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-label">Channels</div>
+              <div class="meta-value">SEO • PPC • Email • Paid Social</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-card-inner">
+            <div class="pill">
+              <span class="pill-dot"></span>
+              Recent roles: Digital Marketing Analyst & Coordinator
+            </div>
+
+            <!-- PROFILE PHOTO (cropped to shoulders/elbows) -->
+            <div style="display:flex;align-items:center;gap:0.6rem;margin:0.6rem 0 0.8rem;">
+              <div style="width:170px;height:170px;border-radius:999px;overflow:hidden;border:2px solid rgba(148,163,184,0.8);">
+                <img src="bittu.png"
+                     alt="Abhinav Reddy Likki"
+                     style="width:140%;height:140%;object-fit:cover;object-position:center 10%;" />
+              </div>
+              <div style="font-size:0.8rem;">
+                <div style="font-weight:600;">Abhinav Reddy Likki</div>
+                <div style="color:var(--text-soft);font-size:0.76rem;">Digital Marketing & Analytics</div>
+              </div>
+            </div>
+
+            <h2 style="font-size:1rem;margin-bottom:0.25rem;">Performance & Analytics Snapshot</h2>
+            <p style="font-size:0.82rem;color:var(--text-soft);margin:0;">
+              Experience across financial services and B2B software, improving acquisition, conversion and marketing
+              efficiency using data-backed strategies.
+            </p>
+
+            <div class="hero-stats">
+              <div class="stat">
+                <div class="stat-label">Lead Conversions</div>
+                <div class="stat-value">+18%</div>
+                <div style="font-size:0.7rem;color:var(--text-soft);">Funnel optimization (GA4 + SQL)</div>
+              </div>
+              <div class="stat">
+                <div class="stat-label">ROAS Improvement</div>
+                <div class="stat-value">+21%</div>
+                <div style="font-size:0.7rem;color:var(--text-soft);">PPC optimization & cohort analysis</div>
+              </div>
+              <div class="stat">
+                <div class="stat-label">Reporting Time</div>
+                <div class="stat-value">-65%</div>
+                <div style="font-size:0.7rem;color:var(--text-soft);">Automated Power BI dashboards</div>
+              </div>
+              <div class="stat">
+                <div class="stat-label">Email SQL Rate</div>
+                <div class="stat-value">+24%</div>
+                <div style="font-size:0.7rem;color:var(--text-soft);">AI-driven nurture workflows</div>
+              </div>
+            </div>
+
+            <div style="font-size:0.78rem;color:var(--text-soft);margin-top:0.3rem;">
+              Experienced with:
+            </div>
+            <div class="stack-tags">
+              <span class="stack-tag">GA4</span>
+              <span class="stack-tag">GTM</span>
+              <span class="stack-tag">Google Ads</span>
+              <span class="stack-tag">Meta Ads</span>
+              <span class="stack-tag">LinkedIn Ads</span>
+              <span class="stack-tag">HubSpot</span>
+              <span class="stack-tag">Marketo</span>
+              <span class="stack-tag">Klaviyo</span>
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Power BI</span>
+              <span class="stack-tag">Tableau</span>
+              <span class="stack-tag">Looker Studio</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">About</div>
+            <h2 class="section-title">Who I am</h2>
+          </div>
+          <p class="section-subtitle">
+            Digital marketing analyst combining performance marketing, analytics and experimentation to help teams make
+            smarter decisions and ship high-impact campaigns.
+          </p>
+        </div>
+
+        <div style="max-width:720px;font-size:0.9rem;color:var(--text-soft);display:flex;flex-direction:column;gap:0.7rem;">
+          <p>
+            I’m a Data-Driven Digital Marketing Analyst with 3+ years of experience across SEO, SEM/PPC, paid social,
+            email automation and full-funnel marketing analytics. I specialize in turning raw data into clear insights
+            and actions that improve acquisition, engagement and conversion metrics.
+          </p>
+          <p>
+            In my recent roles I’ve leveraged <strong>GA4, SQL, Python, GTM, Power BI, Tableau and Looker Studio</strong>
+            to build robust tracking, attribution models and executive dashboards. I’ve worked with cross-functional
+            stakeholders across marketing, product and leadership to prioritize experiments and reallocate budget to the
+            highest-performing channels.
+          </p>
+          <p>
+            My work includes advanced SEO audits, PPC optimization, funnel and cohort analysis, A/B and multivariate
+            testing, marketing mix modeling (MMM) and AI-driven email automation workflows. I enjoy owning problems
+            end-to-end: from instrumentation and data quality to analysis, storytelling and optimization.
+          </p>
+          <p>
+            I’m currently seeking opportunities where I can partner closely with growth, marketing or analytics teams to
+            scale performance and build durable measurement infrastructure.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Skills</div>
+            <h2 class="section-title">Core skills & tools</h2>
+          </div>
+          <p class="section-subtitle">
+            A blend of channel expertise, analytics and technical skills to plan, execute, measure and optimize
+            data-driven marketing programs.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 class="skill-title">Digital Marketing Strategy & Channels</h3>
+            <p class="skill-body">
+              Planning and executing multi-channel acquisition and lifecycle strategies focused on quality traffic and
+              downstream conversions.
+            </p>
+            <div class="skills-list">
+              <span>SEO (On-Page, Off-Page, Technical)</span>
+              <span>SEM / PPC (Google Ads)</span>
+              <span>Meta & LinkedIn Ads</span>
+              <span>Paid Social Campaigns</span>
+              <span>Content Marketing & Copywriting</span>
+              <span>Retargeting & Remarketing</span>
+              <span>Landing Page Optimization</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">Analytics, Testing & Optimization</h3>
+            <p class="skill-body">
+              Measuring end-to-end performance and running experiments to systematically improve ROI and user
+              experience.
+            </p>
+            <div class="skills-list">
+              <span>Google Analytics 4 (GA4)</span>
+              <span>Google Tag Manager</span>
+              <span>Funnel & Cohort Analysis</span>
+              <span>A/B & Multivariate Testing</span>
+              <span>Conversion Rate Optimization (CRO)</span>
+              <span>Marketing Mix Modeling (MMM)</span>
+              <span>User Behavior & Journey Mapping</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">Data & Technical Skills</h3>
+            <p class="skill-body">
+              Using data engineering and analysis tools to create reliable, reusable marketing datasets and dashboards.
+            </p>
+            <div class="skills-list">
+              <span>SQL (MySQL, SQL Server)</span>
+              <span>Python (Pandas, NumPy)</span>
+              <span>Snowflake & BigQuery</span>
+              <span>Marketing Data Modeling</span>
+              <span>Customer Segmentation</span>
+              <span>Predictive Analytics</span>
+              <span>Attribution & ROI Analysis</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">BI, Reporting & Automation</h3>
+            <p class="skill-body">
+              Building self-serve dashboards and automated workflows so stakeholders can quickly understand performance
+              and act on it.
+            </p>
+            <div class="skills-list">
+              <span>Power BI</span>
+              <span>Tableau</span>
+              <span>Looker Studio</span>
+              <span>Executive KPI Dashboards</span>
+              <span>HubSpot • Marketo • Klaviyo</span>
+              <span>AI-Driven Automation & Personalization</span>
+              <span>Stakeholder Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Projects</div>
+            <h2 class="section-title">Selected impact</h2>
+          </div>
+          <p class="section-subtitle">
+            A sample of projects highlighting funnel optimization, SEO, paid media, dashboards, experimentation and
+            lifecycle automation.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-pill">
+              Funnel Optimization · Financial Services
+            </div>
+            <h3 class="project-title">GA4 acquisition funnel analysis & optimization</h3>
+            <div class="project-metric">+18% increase in qualified lead conversions</div>
+            <p class="project-body">
+              Leveraged GA4 and SQL to analyze cross-channel acquisition funnels for retail banking products. Identified
+              key drop-off points, fixed tracking gaps and partnered with channel owners to implement targeted
+              optimizations across landing pages and campaigns.
+            </p>
+            <div class="project-meta">
+              <span>GA4</span>
+              <span>SQL</span>
+              <span>Power BI</span>
+              <span>Attribution & Funnels</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-pill">
+              SEO · Technical & Content
+            </div>
+            <h3 class="project-title">End-to-end SEO technical audit & remediation</h3>
+            <div class="project-metric">+27% organic visibility · +22% non-brand traffic</div>
+            <p class="project-body">
+              Conducted advanced SEO audits (on-page, off-page, technical) across retail banking product pages. Resolved
+              indexation and schema issues, improved internal linking and optimized metadata and content to grow
+              high-intent organic sessions.
+            </p>
+            <div class="project-meta">
+              <span>Technical SEO</span>
+              <span>Google Search Console</span>
+              <span>Keyword Strategy</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-pill">
+              Paid Media · PPC
+            </div>
+            <h3 class="project-title">PPC optimization across Google, Meta & LinkedIn</h3>
+            <div class="project-metric">-14% CAC · +21% ROAS for priority products</div>
+            <p class="project-body">
+              Managed SEM/PPC campaigns using cohort analysis, keyword intent clustering, audience segmentation and
+              negative keyword refinement. Rebalanced budgets towards higher-performing ad groups and channels to
+              improve efficiency and lead quality.
+            </p>
+            <div class="project-meta">
+              <span>Google Ads</span>
+              <span>Meta Ads</span>
+              <span>LinkedIn Ads</span>
+              <span>ROAS Optimization</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-pill">
+              BI & Reporting Automation
+            </div>
+            <h3 class="project-title">Unified marketing performance dashboards</h3>
+            <div class="project-metric">-65% manual reporting time for leadership</div>
+            <p class="project-body">
+              Built automated dashboards in Power BI, integrating GA4, CRM, HubSpot and ad platform data using SQL
+              pipelines. Created standardized KPI views for senior leaders, enabling near real-time monitoring and
+              faster decision-making.
+            </p>
+            <div class="project-meta">
+              <span>Power BI</span>
+              <span>SQL</span>
+              <span>HubSpot</span>
+              <span>Marketing Data Modeling</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-pill">
+              Experimentation · CRO
+            </div>
+            <h3 class="project-title">Structured A/B & multivariate testing program</h3>
+            <div class="project-metric">+19% CTR · +11% conversion rate</div>
+            <p class="project-body">
+              Designed and executed A/B and multivariate tests across landing pages, CTAs and paid ad creatives. Used
+              statistical analysis to identify winning variants and rolled them out to production, improving engagement
+              and conversion rates across key funnels.
+            </p>
+            <div class="project-meta">
+              <span>CRO</span>
+              <span>A/B Testing</span>
+              <span>GA4</span>
+              <span>Experiment Design</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-pill">
+              Lifecycle · Email Automation
+            </div>
+            <h3 class="project-title">AI-powered nurture & lifecycle automation</h3>
+            <div class="project-metric">+24% MQL → SQL progression</div>
+            <p class="project-body">
+              Implemented HubSpot-driven marketing automation workflows enriched with AI-based behavioral triggers and
+              segmentation. Improved engagement across nurture campaigns and increased the volume of sales-ready leads.
+            </p>
+            <div class="project-meta">
+              <span>HubSpot</span>
+              <span>Klaviyo</span>
+              <span>Lifecycle Automation</span>
+              <span>Generative AI</span>
+            </div>
+          </article>
+        </div>
+        <!-- VISUAL DASHBOARDS GALLERY -->
+        <div class="dashboards-wrapper">
+          <h3 class="dashboards-title">Visual dashboards</h3>
+          <p class="dashboards-subtitle">
+            Sample snapshots of analytics and performance dashboards I work with to monitor traffic,
+            conversions and channel-level ROI across GA4, PPC, SEO and lifecycle programs.
+          </p>
+
+          <div class="dashboard-grid">
+            <!-- GA4 Dashboard -->
+            <div class="dashboard-item">
+              <div class="dashboard-thumb">
+                <img src="dashboard-ga4.jpg" alt="Sample GA4 acquisition and behavior dashboard">
+              </div>
+              <div class="dashboard-label">GA4 acquisition & engagement</div>
+              <div class="dashboard-tagline">
+                Event-based tracking, funnels and cohorts to understand user behavior and drop-offs.
+              </div>
+            </div>
+
+            <!-- PPC Dashboard -->
+            <div class="dashboard-item">
+              <div class="dashboard-thumb">
+                <img src="dashboard-ppc.jpg" alt="Sample PPC performance dashboard">
+              </div>
+              <div class="dashboard-label">PPC & paid media performance</div>
+              <div class="dashboard-tagline">
+                CPC, CTR, CPA and ROAS views across Google Ads, Meta and LinkedIn campaigns.
+              </div>
+            </div>
+
+            <!-- SEO Dashboard -->
+            <div class="dashboard-item">
+              <div class="dashboard-thumb">
+                <img src="dashboard-seo.jpg" alt="Sample SEO performance dashboard">
+              </div>
+              <div class="dashboard-label">SEO & organic search</div>
+              <div class="dashboard-tagline">
+                Non-brand sessions, keyword rankings and organic conversion performance.
+              </div>
+            </div>
+
+            <!-- Email / Lifecycle Dashboard -->
+            <div class="dashboard-item">
+              <div class="dashboard-thumb">
+                <img src="dashboard-email.jpg" alt="Sample email and lifecycle dashboard">
+              </div>
+              <div class="dashboard-label">Email & lifecycle funnels</div>
+              <div class="dashboard-tagline">
+                Open rates, CTR, nurture flows and MQL→SQL progression across segments.
+              </div>
+            </div>
+
+            <!-- Overview / Executive Dashboard -->
+            <div class="dashboard-item">
+              <div class="dashboard-thumb">
+                <img src="dashboard-overview.jpg" alt="Sample executive marketing overview dashboard">
+              </div>
+              <div class="dashboard-label">Executive performance overview</div>
+              <div class="dashboard-tagline">
+                Unified view of key KPIs across channels for leadership reporting and decisions.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Experience</div>
+            <h2 class="section-title">Professional experience</h2>
+          </div>
+          <p class="section-subtitle">
+            Roles focused on digital acquisition, performance marketing, analytics and experimentation across financial
+            services and B2B software.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="exp-card">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Digital Marketing Analyst</div>
+                <div class="exp-company">JPMorgan Chase & Co · USA</div>
+              </div>
+              <div class="exp-meta">Dec 2024 – Present</div>
+            </div>
+            <ul class="exp-list">
+              <li>
+                Leveraged GA4 and SQL to analyze cross-channel acquisition funnels, identifying performance drop-offs
+                and enabling optimization actions that lifted qualified lead conversions by 18% within one quarter.
+              </li>
+              <li>
+                Performed advanced SEO audits (on-page, off-page, technical) across retail banking product pages,
+                resolving indexation and schema issues that improved organic visibility by 27% and boosted non-brand
+                traffic by 22%.
+              </li>
+              <li>
+                Optimized SEM/PPC campaigns across Google Ads, Meta Ads and LinkedIn, applying cohort analysis and
+                negative keyword refinement to reduce CAC by 14% and increase ROAS by 21% for priority financial
+                products.
+              </li>
+              <li>
+                Built automated marketing performance dashboards in Power BI, integrating GA4, CRM, HubSpot and
+                ad-platform data using SQL pipelines, enabling real-time KPI tracking and reducing manual reporting time
+                by 65%.
+              </li>
+              <li>
+                Designed and executed A/B and multivariate tests on landing pages and paid creatives, generating
+                insights that increased CTR by 19% and improved conversion rates by 11%.
+              </li>
+              <li>
+                Applied Python (Pandas, NumPy) to develop marketing mix modeling (MMM) simulations, quantifying channel
+                contribution and guiding budget reallocation that increased high-intent traffic by 16%.
+              </li>
+              <li>
+                Implemented HubSpot-driven automation workflows enriched with AI-based behavioral triggers, improving
+                nurture email engagement and raising MQL-to-SQL progression by 24%.
+              </li>
+              <li>
+                Delivered executive-level performance summaries for retail banking and credit products, transforming
+                granular data into actionable insights that improved quarterly digital campaign ROI by 17%.
+              </li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Digital Marketing Coordinator</div>
+                <div class="exp-company">Fusion Software Technologies · India</div>
+              </div>
+              <div class="exp-meta">Aug 2021 – Aug 2023</div>
+            </div>
+            <ul class="exp-list">
+              <li>
+                Executed end-to-end SEO strategy across product and service pages, optimizing site structure, metadata
+                and backlinks to increase organic impressions by 42% and improve top-10 keyword rankings by 35%.
+              </li>
+              <li>
+                Managed SEM/PPC campaigns on Google Ads and Meta Ads, applying keyword intent clustering and audience
+                segmentation to raise lead quality by 28% and reduce CPC by 18%.
+              </li>
+              <li>
+                Developed targeted email automation workflows in Marketo and Klaviyo using behavioral triggers and
+                segmentation models that improved email CTR by 31% and boosted campaign-driven revenue by 22%.
+              </li>
+              <li>
+                Implemented GTM tracking architecture for events, conversions and remarketing tags, enabling consistent
+                data accuracy across analytics tools and improving attribution reliability.
+              </li>
+              <li>
+                Created interactive performance dashboards in Looker Studio and Tableau, integrating PPC, SEO, CRM and
+                web analytics data to accelerate reporting efficiency by 60% and support weekly leadership reviews.
+              </li>
+              <li>
+                Conducted competitor benchmarking, sentiment analysis and social listening to uncover user concerns and
+                market gaps that informed content strategy and increased engagement on priority assets by 39%.
+              </li>
+              <li>
+                Led CRO and A/B testing initiatives across landing pages and funnels, identifying UX improvements that
+                increased overall conversion rates by 17% and reduced bounce rate by 23%.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Education</div>
+            <h2 class="section-title">Academic background</h2>
+          </div>
+          <p class="section-subtitle">
+            A blend of information technology management and computer science, supporting both marketing and technical
+            problem-solving.
+          </p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-title">M.S. in Information Technology Management</div>
+            <div class="edu-school">Webster University · Missouri, USA</div>
+            <div class="edu-meta">Graduated Aug 2025</div>
+            <p style="margin-top:0.4rem;">
+              Coursework included IT strategy, data analytics, project management and systems design,
+              providing a strong foundation for data-driven marketing and analytics roles.
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-title">B.Tech in Computer Science & Engineering</div>
+            <div class="edu-school">Scient Institute of Engineering and Technology · India</div>
+            <div class="edu-meta">Graduated Jul 2023</div>
+            <p style="margin-top:0.4rem;">
+              Built core technical skills in computer science, programming and systems thinking that support hands-on
+              work with SQL, Python and modern marketing technology stacks.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Contact</div>
+            <h2 class="section-title">Let’s talk</h2>
+          </div>
+          <p class="section-subtitle">
+            Open to full-time roles in digital marketing, performance marketing, marketing analytics and related
+            positions. Happy to discuss how I can support your team’s growth goals.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-item">
+              <div class="contact-label">Email</div>
+              <div class="contact-value">abhinavreddylikki@gmail.com</div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">Phone</div>
+              <div class="contact-value">+1 (302) 480-6717</div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">Location</div>
+              <div class="contact-value">USA · Open to relocate</div>
+            </div>
+
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/abhinav-likki-66991a22a/"
+                 class="chip-link"
+                 target="_blank"
+                 rel="noopener">
+                LinkedIn
+              </a>
+              <a href="https://drive.google.com/file/d/1523T6gv5bTClI2eRoEMt_Lhq3TAxaVo4/view?usp=sharing"
+                 class="chip-link"
+                 target="_blank"
+                 rel="noopener">
+                Résumé (PDF)
+              </a>
+              <a href="#projects" class="chip-link">Project Highlights</a>
+            </div>
+
+            <p class="contact-note">
+              Feel free to reach out regarding roles, collaborations or freelance analytics projects. I usually respond
+              within 24 hours.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>© <span id="year"></span> · Abhinav Reddy Likki · Digital Marketing & Analytics</div>
+        <div class="footer-links">
+          <span>SEO · PPC · Analytics · Automation</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
